@@ -1,6 +1,6 @@
 ---
 - name: Ensure Apache is installed and running
-  hosts: localhost
+  hosts: app
   become: true
   tasks:
     - name: Install httpd
